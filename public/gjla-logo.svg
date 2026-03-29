@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" fill="none">
+<rect width="400" height="120" fill="#1B2A4A"/>
+<path d="M20 18 L80 18 L80 60 L50 84 L20 60 Z" fill="#FFFFFF" stroke="#E8A020" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M32 35 L44 47 L32 59" stroke="#E8A020" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.3"/>
+<path d="M44 35 L56 47 L44 59" stroke="#E8A020" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.6"/>
+<path d="M56 35 L68 47 L56 59" stroke="#E8A020" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="100" y="46" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">Gender Justice</text>
+<text x="100" y="72" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">League Action</text>
+<text x="100" y="90" font-family="Calibri, Segoe UI, sans-serif" font-size="9" font-weight="700" fill="#E8A020" letter-spacing="3" text-transform="uppercase">DIGNITY. RIGHTS. POWER.</text>
+</svg>
